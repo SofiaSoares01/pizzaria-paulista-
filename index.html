@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pizzaria Bella Massa</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>🍕 Pizzaria Paulista</h1>
+<p>As melhores pizzas da cidade!</p>
+</header>
+
+<p></p>
+
+<div class="categorias">
+
+<button onclick="mostrarCategoria('pizzas')">🍕 Pizzas</button>
+
+<button onclick="mostrarCategoria('hamburgueres')">🍔 Hambúrgueres</button>
+
+<button onclick="mostrarCategoria('bebidas')">🥤 Bebidas</button>
+
+<button onclick="mostrarCategoria('extras')">🍟 Extras</button>
+
+<button onclick="mostrarCategoria('combos')">🎁 Combos</button>
+
+</div>
+
+<section class="produtos">
+
+<!-- Categoria de pizzas -->
+
+<div class="categoria" id="pizzas">
+
+<div class="card">
+
+    <img src="https://www.sabornamesa.com.br/media/k2/items/cache/513d7a0ab11e38f7bd117d760146fed3_XL.jpg" alt="pizza de calabresa" height="120" onclick="verImagem(this.src)">
+
+<h3>Pizza Calabresa</h3>
+
+<p>Molho, queijo e calabresa</p>
+
+<span>R$ 35</span>
+
+<button onclick="adicionar('Pizza Calabresa',35)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://www.cenariomt.com.br/wp-content/uploads/2024/05/Pizza-de-frango-com-catupiry.jpg" alt="pizza de frengo com catupiry" height="120" width="170" onclick="verImagem(this.src)">
+
+<h3>Pizza Frango com Catupiry</h3>
+
+<p>Frango cremoso com catupiry</p>
+
+<span>R$ 38</span>
+
+<button onclick="adicionar('Pizza Frango com Catupiry',38)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://uploads.metropoles.com/wp-content/uploads/2020/07/08135534/pizza-de-frango-com-milho.jpg" alt="pizza de Frango" height="114" onclick="verImagem(this.src)">
+
+<h3>Pizza de Frango</h3>
+
+<p>pizza de frango com acompanhamentos</p>
+
+<span>R$ 35</span>
+
+<button onclick="adicionar('Pizza de Frango',35)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://th.bing.com/th/id/R.b548f4af21161fc9208f3dc5ab265ffd?rik=OD8G601X90KHTA&riu=http%3a%2f%2fwww.receitadodia.com%2fwp-content%2fuploads%2f2015%2f08%2fReceita-de-pizza-portuguesa.jpg&ehk=dDMkvfTCKuMBy%2be3r94pVjAgjklonVfJrSa4%2buPC2FE%3d&risl=&pid=ImgRaw&r=0" alt="pizza portuguesa" height="115" onclick="verImagem(this.src)">
+
+<h3>Pizza Portuguesa</h3>
+
+<p>Molho, queijo, presunto, ovo...</p>
+
+<span>R$ 38</span>
+
+<button onclick="adicionar('Pizza Portuguesa', 38)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://tse1.mm.bing.net/th/id/OIP.r6QNsFDrNL6nrOMhstm88gHaEO?rs=1&pid=ImgDetMain&o=7&rm=3" alt="pizza marguerita" height="100" onclick="verImagem(this.src)">
+
+<h3>Pizza Marguerita</h3>
+
+<p>Molho, queijo, tomate, manjericão...</p>
+
+<span>R$ 30</span>
+
+<button onclick="adicionar('pizza marguerita', 30)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+    <img src="https://thumbs.dreamstime.com/b/traditional-brazilian-pizza-canadian-loin-mushrooms-known-as-de-lombo-canadense-com-champignon-274816716.jpg" alt="pizza de lombinho" height="160" onclick="verImagem(this.src)">
+
+    <h3>Pizza Lombinho</h3>
+
+    <p>molho, queijo, lombinho, cogumelo...</p>
+
+    <span>R$ 40</span>
+
+    <button onclick="adicionar('pizza de lombinho', 40)">
+    Adicionar
+    </button>
+</div>
+
+</div>
+
+<!-- Categoria de hamburgueres -->
+
+<div class="categoria" id="hamburgueres">
+
+    <div class="card">
+        <img src="https://cdn0.umcomo.com.br/pt/posts/4/6/6/hamburguer_classico_30664_0_600.jpg" alt="hamburguer com bacon" height="120" onclick="verImagem(this.src)">
+
+        <h3>hamburguer com bacon</h3>
+
+        <p>carne de hamburguer, queijo, salada e bacon</p>
+
+        <span>R$ 15</span>
+
+        <button onclick="adicionar('hamburguer com bacon',15)">
+        Adicionar
+        </button>
+
+    </div>
+
+
+    <div class="card">
+
+        <img src="https://www.sabornamesa.com.br/media/k2/items/cache/bf1e20a4462b71e3cc4cece2a8c96ac8_XL.jpg" alt="hamburguer triplo" height="150" onclick="verImagem(this.src)">
+        
+        <h3>hamburguer triplo</h3>
+
+        <p>três carnes de hamburguer e e queijo cheddar derretido</p>
+
+        <span>R$ 20</span>
+
+        <button onclick="adicionar('hamburguer triplo',20)">
+        Adicionar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://saudelab.com/wp-content/uploads/2023/02/hamburguer-caseiro-artesanal.jpg" alt="hamburguer tradicional" height="120" onclick="verImagem(this.src)">
+
+        <h3>Hamburguer tradicional</h3>
+
+        <p>carne, queijo e salada</p>
+
+        <span>R$ 10</span>
+
+        <button onclick="adicionar('hamburguer tradicional',10)">
+        Adicionar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Categoria de bebidas -->
+
+<div class="categoria" id="bebidas">
+
+<div class="card">
+
+    <img src="https://tse2.mm.bing.net/th/id/OIP.IUs8ngbwj29Ng9Nj0vZv8QHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Coca-Cola de 2L" height="150" onclick="verImagem(this.src)">
+
+<h3>Coca-Cola 2L</h3>
+
+<p>Coca-Cola</p>
+
+<span>R$ 12</span>
+
+<button onclick="adicionar('Coca-Cola 2L',12)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://tse3.mm.bing.net/th/id/OIP.7c_KOVna8ckwfevsOZGEMQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Guaraná 2L" height="150" onclick="verImagem(this.src)">
+
+<h3>Guaraná 2L</h3>
+
+<p>Guaraná 2L</p>
+
+<span>R$ 10</span>
+
+<button onclick="adicionar('Guaraná 2L', 10)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://pizzaup.premiodelivery.com.br/_core/_uploads/172/2024/01/18320301249adefi32if.jpg" alt="Coca-Cola caçulinha" height="150" onclick="verImagem(this.src)">
+
+<h3>Coca-Cola caçulinha</h3>
+
+<span>R$ 5</span>
+
+<button onclick="adicionar('Coca-Cola caçulinha', 5)">
+Adicionar
+</button>
+</div>
+
+<div class="card">
+
+    <img src="https://tse3.mm.bing.net/th/id/OIP.NCrQcUPV2CfH_PRJMgE4DwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Guaraná caçulinha" height="150" onclick="verImagem(this.src)">
+
+<h3>Guaraná caçulinha</h3>
+
+<span>R$ 4</span>
+
+<button onclick="adicionar('Guaraná caçulinha', 4)">
+Adicionar
+</button>
+</div>
+
+</div>
+
+<!--categoria de extras-->
+
+<div class="categoria" id="extras">
+
+    <div class="card">
+
+        <img src="https://recipe-cookbook.com/wp-content/uploads/2024/10/Batata-Frita-na-Airfryer-com-Cheddar-e-Bacon-Recipe-CookBook.com_-1024x700.jpg" alt="batata frita com bacon e cheddar" height="140" onclick="verImagem(this.src)">
+    
+        <h3>Batata Frita com Cheddar e Bacon</h3>
+
+        <span>R$ 12,50</span>
+
+        <button onclick="adicionar('batata frita com cheddar e bacon',12.50)">
+        Adicionar
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="https://receitarapido.com/wp-content/uploads/2023/01/batata-frita-sequinha-e-crocante-942x628.jpg" alt="batata frita comum" height="130" onclick="verImagem(this.src)">
+       
+        <h3>Batata Frita comum</h3>
+
+        <span>R$ 10</span>
+
+        <button onclick="adicionar('batata frita comum',10)">
+        Adicionar
+        </button>
+    </div>
+
+    <div class="card">
+
+        <img src="https://tse1.mm.bing.net/th/id/OIP.y0HMzpnbei_X1UEjsO13ZAHaD4?rs=1&pid=ImgDetMain&o=7&rm=3" alt="batata frita com calabresa" height="110" onclick="verImagem(this.src)">
+
+        <h3>Batata frita com calabresa</h3>
+
+        <span>R$ 13</span>
+
+        <button onclick="adicionar('batata frita com calabresa',13)">
+        Adicionar
+        </button>
+    </div>
+
+</div>
+
+    <!--categoria de combos-->
+
+<div class="categoria" id="combos">
+
+    <div class="card">
+
+        <img src="https://casaeconstrucao.org/wp-content/uploads/2021/03/9-combo-de-lanches-com-porcoes-de-fritas-e-calabresa.jpg" alt="combo recheado" height="140" onclick="verImagem(this.src)">
+
+        <h3>combo recheado</h3>
+
+        <h4>serve até 4 pessoas</h4>
+
+        <p>dois cachorros-quentes, dois hamburgueres, uma porção de coxinha, uma porção de batata frita com calabresa e cheddar, nugguets de frango e molho caseiro.</p>
+
+        <span>R$ 65</span>
+        
+        <button onclick="adicionar('combo recheado', 65)">
+        Adicionar
+        </button>
+    </div>
+
+</div>
+
+</section>
+
+
+<section class="carrinho">
+
+<h2>🛒 Seu pedido (<span id="contador">0</span>)</h2>
+
+<ul id="listaCarrinho"></ul>
+
+<p class="total">
+Total: R$ <span id="total">0</span>
+</p>
+
+<button class="finalizar" onclick="enviarPedido()">
+Finalizar pedido
+</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
